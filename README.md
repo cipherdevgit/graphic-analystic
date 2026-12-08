@@ -1,8 +1,5 @@
 # Graphic Analystic
 
-> **Fait avec une IA.** Le code a été écrit par une IA (Claude, d'Anthropic).
-> *Made with AI: the code was written by Claude, by Anthropic.*
-
 Un éditeur de graphiques animés qui tient dans un seul fichier.
 
 ![Aperçu](apercu.png)
